@@ -4,8 +4,7 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
-export default defineConfig(({ command, mode }) => ({
-  base: command === 'build' ? '/ristrutturazione-casa-main/' : '/',
+export default defineConfig(({ mode }) => ({
   server: {
     host: "::",
     port: 8080,
